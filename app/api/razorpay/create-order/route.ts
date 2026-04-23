@@ -3,6 +3,8 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth'
 import { razorpay, PLANS } from '@/lib/razorpay'
 
+export const dynamic = 'force-dynamic'
+
 export async function POST(req: NextRequest) {
   // req is used only for session check — no body needed for lifetime
   void req

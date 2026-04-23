@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { verifyWebhookSignature, getPaidUntil, PlanKey } from '@/lib/razorpay'
 import { supabaseAdmin } from '@/lib/supabase'
 
+export const dynamic = 'force-dynamic'
+
 interface RazorpayWebhookEvent {
   event: string
   payload: {
