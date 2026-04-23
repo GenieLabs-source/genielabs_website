@@ -1,10 +1,10 @@
 import Razorpay from 'razorpay'
 import crypto from 'crypto'
 
-// Server-side Razorpay instance
+// Server-side Razorpay instance (lazy — only used at request time, never at build time)
 export const razorpay = new Razorpay({
-  key_id:     process.env.RAZORPAY_KEY_ID!,
-  key_secret: process.env.RAZORPAY_KEY_SECRET!,
+  key_id:     process.env.RAZORPAY_KEY_ID     ?? 'placeholder',
+  key_secret: process.env.RAZORPAY_KEY_SECRET ?? 'placeholder',
 })
 
 // Plan configuration
