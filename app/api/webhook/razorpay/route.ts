@@ -2,9 +2,6 @@ import { NextRequest, NextResponse } from 'next/server'
 import { verifyWebhookSignature, getPaidUntil, PlanKey } from '@/lib/razorpay'
 import { supabaseAdmin } from '@/lib/supabase'
 
-// Must read raw body for signature verification
-export const config = { api: { bodyParser: false } }
-
 interface RazorpayWebhookEvent {
   event: string
   payload: {
