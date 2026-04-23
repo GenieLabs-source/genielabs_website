@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:           #0a0a0f;
+  --bg2:          #111118;
+  --bg3:          #18181f;
+  --card:         #111118;
+  --border:       #26262f;
+  --text:         #f0effe;
+  --text-muted:   #9b98b8;
+  --purple:       #7c5aff;
+  --purple-light: #9b7dff;
+  --green:        #3dd68c;
+  --red:          #ff6b6b;
+  --amber:        #f5a623;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
