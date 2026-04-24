@@ -12,7 +12,7 @@ export default function TravelGeniePage() {
         </div>
         <h1 className="text-4xl md:text-5xl font-bold text-[#f0effe] mb-4">Travel Genie</h1>
         <p className="text-lg text-[#9b98b8] max-w-xl mx-auto mb-10">
-          Plan smarter trips with AI. Compare prices, build itineraries, and never miss a deal — all while you browse.
+          Plan smarter trips with AI. Compare prices, build itineraries, and never miss a deal, all while you browse.
         </p>
         <form className="flex gap-3 w-full max-w-md">
           <input

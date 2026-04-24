@@ -52,7 +52,14 @@ export default function Navbar({ light = false }: { light?: boolean }) {
             {productsOpen && (
               <div className={`absolute top-8 left-0 w-52 border rounded-xl shadow-xl overflow-hidden ${dropBg}`}>
                 <Link href="/products/job-genie" className={`flex items-center gap-3 px-4 py-3 transition-colors ${dropHover}`}>
-                  <span className="text-lg">🧞</span>
+                  <span className="flex items-center justify-center w-7 h-7 rounded-md" style={{ background: '#0d1b4b' }}>
+                    <svg viewBox="0 0 20 20" fill="none" stroke="white" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" width="14" height="14">
+                      <path d="M6 2h8a1 1 0 011 1v14a1 1 0 01-1 1H6a1 1 0 01-1-1V3a1 1 0 011-1z"/>
+                      <path d="M7 8h6M7 11h4"/>
+                      <circle cx="14" cy="14" r="3.5" fill="#22c55e" stroke="none"/>
+                      <path d="M12.7 14l.8.8 1.5-1.5" stroke="white" strokeWidth="1.2"/>
+                    </svg>
+                  </span>
                   <div>
                     <p className={`text-sm font-medium ${dropText}`}>Job Genie</p>
                     <p className={`text-xs ${dropMuted}`}>ATS scorer & tracker</p>

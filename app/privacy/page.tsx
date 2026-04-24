@@ -20,10 +20,10 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-lg font-semibold text-[#f0effe] mb-3">2. Data We Collect</h2>
               <ul className="list-disc pl-5 flex flex-col gap-2">
-                <li><strong className="text-[#f0effe]">Resume text</strong> — Stored locally in your browser using <code className="text-xs bg-[#111118] px-1 py-0.5 rounded">chrome.storage</code>. Never uploaded to our servers.</li>
-                <li><strong className="text-[#f0effe]">Job details</strong> — Job title, company, JD text, and URL extracted from job pages. Saved to your own Google Sheet via the Google Sheets API.</li>
-                <li><strong className="text-[#f0effe]">Google account email</strong> — Used only for Google Sheets OAuth authentication. We do not store your Google credentials.</li>
-                <li><strong className="text-[#f0effe]">AI scoring</strong> — All AI processing (Jina embeddings) runs entirely in your browser. No resume data is sent to any external AI service.</li>
+                <li><strong className="text-[#f0effe]">Resume text:</strong> Stored locally in your browser using <code className="text-xs bg-[#111118] px-1 py-0.5 rounded">chrome.storage</code>. Never uploaded to our servers.</li>
+                <li><strong className="text-[#f0effe]">Job details:</strong> Job title, company, JD text, and URL extracted from job pages. Saved to your own Google Sheet via the Google Sheets API.</li>
+                <li><strong className="text-[#f0effe]">Google account email:</strong> Used only for Google Sheets OAuth authentication. We do not store your Google credentials.</li>
+                <li><strong className="text-[#f0effe]">AI scoring:</strong> All AI processing runs entirely in your browser. No resume data is sent to any external AI service.</li>
               </ul>
             </section>
 

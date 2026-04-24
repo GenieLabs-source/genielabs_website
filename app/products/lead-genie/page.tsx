@@ -12,7 +12,7 @@ export default function LeadGeniePage() {
         </div>
         <h1 className="text-4xl md:text-5xl font-bold text-[#f0effe] mb-4">Lead Genie</h1>
         <p className="text-lg text-[#9b98b8] max-w-xl mx-auto mb-10">
-          AI-powered lead generation and enrichment. Find the right people, at the right companies — without leaving your browser.
+          AI-powered lead generation and enrichment. Find the right people at the right companies, without leaving your browser.
         </p>
         <form className="flex gap-3 w-full max-w-md">
           <input
