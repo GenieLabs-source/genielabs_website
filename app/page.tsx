@@ -100,11 +100,13 @@ export default function HomePage() {
               Chrome Extension · Free to install · No signup needed
             </div>
             <h1 className="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6" style={{ color: '#0d1b4b' }}>
-              Stop Guess-Applying.{' '}
-              <span style={{ color: '#2a4dbf' }}></span>
-              <br />Know your ATS score in real time,
-              <br /> Auto-track every application.
-            </h1>
+              Stop Guess-Applying to Jobs.{' '}
+             </h1> 
+             
+            <h2 lassName="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6" style={{ color: '#2a4dbf' }}>
+            <br /> Know Real Time ATS Score,
+            <br /> Auto-track every application.
+             </h2> 
             <p className="text-lg max-w-2xl mx-auto mb-10 leading-relaxed" style={{ color: '#3a4f7a' }}>
               Job Genie scores your resume against any job description using real ATS simulation + Neural AI, all in{' '}
               <strong style={{ color: '#0d1b4b' }}>real time</strong>. It also automatically tracks every application
