@@ -101,8 +101,9 @@ export default function HomePage() {
             </div>
             <h1 className="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6" style={{ color: '#0d1b4b' }}>
               Stop Guess-Applying.{' '}
-              <span style={{ color: '#2a4dbf' }}>Know your score,</span>
-              <br />track every application.
+              <span style={{ color: '#2a4dbf' }}></span>
+              <br />Know your ATS score in real time,
+              <br /> Auto-track every application.
             </h1>
             <p className="text-lg max-w-2xl mx-auto mb-10 leading-relaxed" style={{ color: '#3a4f7a' }}>
               Job Genie scores your resume against any job description using real ATS simulation + Neural AI, all in{' '}
