@@ -103,7 +103,7 @@ export default function HomePage() {
               Stop Guess-Applying to Jobs.{' '}
              </h1> 
              
-            <h2 lassName="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6" style={{ color: '#2a4dbf' }}>
+            <h2 className="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6" style={{ color: '#2a4dbf' }}>
             <br /> Know Real Time ATS Score,
             <br /> Auto-track every application.
              </h2> 
