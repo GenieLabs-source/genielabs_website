@@ -111,7 +111,7 @@ export default function JobGeniePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
-                href="https://chrome.google.com/webstore"
+                href="https://chromewebstore.google.com/detail/mkilmdekgbogefinknfealmoddmgkfcg?utm_source=item-share-cb"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold px-8 py-3.5 rounded-xl transition-all text-base text-white"
@@ -242,7 +242,7 @@ export default function JobGeniePage() {
             Install Job Genie and get your first ATS score in under 60 seconds. Works on 40+ job boards out of the box.
           </p>
           <a
-            href="https://chrome.google.com/webstore"
+            href="https://chromewebstore.google.com/detail/mkilmdekgbogefinknfealmoddmgkfcg?utm_source=item-share-cb"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block font-semibold px-8 py-3.5 rounded-xl transition-all text-white"
